@@ -5258,6 +5258,262 @@
       "rir": null,
       "notes": "",
       "source": "Registro interactivo confirmado por usuario 30/11/2026 · lunes sin hombros"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d2-e5",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d2-e5",
+      "exercise": "Sentadilla libre",
+      "sets": [
+        {
+          "kg": 80,
+          "reps": 10,
+          "load_scope": "peso total con barra"
+        },
+        {
+          "kg": 80,
+          "reps": 10,
+          "load_scope": "peso total con barra"
+        },
+        {
+          "kg": 80,
+          "reps": 10,
+          "load_scope": "peso total con barra"
+        },
+        {
+          "kg": 80,
+          "reps": 10,
+          "load_scope": "peso total con barra"
+        }
+      ],
+      "reported_load_kg": 80,
+      "reported_sets": 4,
+      "record_status": "confirmado",
+      "load_scope": "peso total con barra",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d2-e1",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d2-e1",
+      "exercise": "Prensa horizontal Technogym (asiento deslizante)",
+      "sets": [
+        {
+          "kg": 140,
+          "reps": 15,
+          "load_scope": "carga indicada en máquina"
+        },
+        {
+          "kg": 140,
+          "reps": 15,
+          "load_scope": "carga indicada en máquina"
+        },
+        {
+          "kg": 140,
+          "reps": 15,
+          "load_scope": "carga indicada en máquina"
+        }
+      ],
+      "reported_load_kg": 140,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "carga indicada en máquina",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d2-e2",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d2-e2",
+      "exercise": "Curl femoral sentado",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 15,
+          "load_scope": "máquina"
+        },
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "máquina"
+        },
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "máquina"
+        }
+      ],
+      "reported_load_kg": 55,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d2-e3",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d2-e3",
+      "exercise": "Extensión de cuádriceps",
+      "sets": [
+        {
+          "kg": 80,
+          "reps": 15,
+          "load_scope": "máquina"
+        },
+        {
+          "kg": 80,
+          "reps": 12,
+          "load_scope": "máquina"
+        },
+        {
+          "kg": 80,
+          "reps": 12,
+          "load_scope": "máquina"
+        }
+      ],
+      "reported_load_kg": 80,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d2-e4",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d2-e4",
+      "exercise": "Gemelos de pie",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 15,
+          "load_scope": "equipo a confirmar"
+        },
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "equipo a confirmar"
+        },
+        {
+          "kg": 60,
+          "reps": 10,
+          "load_scope": "equipo a confirmar"
+        },
+        {
+          "kg": 65,
+          "reps": 10,
+          "load_scope": "equipo a confirmar"
+        }
+      ],
+      "reported_load_kg": 55,
+      "reported_sets": 4,
+      "record_status": "confirmado",
+      "load_scope": "equipo a confirmar",
+      "rir": null,
+      "notes": "Gemelos de pie. El usuario no informó el modelo de equipo; no equiparar directamente con gemelos sentado ni asumir el equipo.",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d1-v2e4",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d1-v2e4",
+      "exercise": "Press de hombros con mancuernas",
+      "sets": [
+        {
+          "kg": 26,
+          "reps": 10,
+          "load_scope": "por mancuerna"
+        },
+        {
+          "kg": 26,
+          "reps": 10,
+          "load_scope": "por mancuerna"
+        },
+        {
+          "kg": 26,
+          "reps": 10,
+          "load_scope": "por mancuerna"
+        }
+      ],
+      "reported_load_kg": 26,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Hombros trasladados del lunes (semana 7, día 1) al martes 01/12; se conserva el ID original del plan.",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-01|hp261017-w7-d1-e4",
+      "date": "2026-12-01",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 2,
+      "exercise_id": "hp261017-w7-d1-e4",
+      "exercise": "Vuelos laterales sentado con mancuernas",
+      "sets": [
+        {
+          "kg": 10,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "drop_set_kg": 7,
+          "drop_set_reps": null,
+          "drop_set_load_scope": "por mancuerna",
+          "drop_set_until_failure": true,
+          "technique": "superserie descendente"
+        },
+        {
+          "kg": 10,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "drop_set_kg": 7,
+          "drop_set_reps": null,
+          "drop_set_load_scope": "por mancuerna",
+          "drop_set_until_failure": true,
+          "technique": "superserie descendente"
+        },
+        {
+          "kg": 10,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "drop_set_kg": 7,
+          "drop_set_reps": null,
+          "drop_set_load_scope": "por mancuerna",
+          "drop_set_until_failure": true,
+          "technique": "superserie descendente"
+        }
+      ],
+      "reported_load_kg": 10,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Hombros trasladados del lunes (semana 7, día 1) al martes 01/12; se conserva el ID original del plan. Vuelos laterales sentado con mancuernas: usuario informó 'Vuelos hice superserie 10kg + 7kg al fallo'. Cada serie compuesta registra 10 kg × 12 rep, seguido de 7 kg al fallo (repeticiones exactas no informadas). Aunque el selector indicó modalidad convencional, prevalece la aclaración textual de la ejecución real. No computar seis series ni inventar reps del segundo tramo.",
+      "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
     }
   ],
   "workout_metrics": [
