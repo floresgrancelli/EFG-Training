@@ -5514,6 +5514,228 @@
       "rir": null,
       "notes": "Hombros trasladados del lunes (semana 7, día 1) al martes 01/12; se conserva el ID original del plan. Vuelos laterales sentado con mancuernas: usuario informó 'Vuelos hice superserie 10kg + 7kg al fallo'. Cada serie compuesta registra 10 kg × 12 rep, seguido de 7 kg al fallo (repeticiones exactas no informadas). Aunque el selector indicó modalidad convencional, prevalece la aclaración textual de la ejecución real. No computar seis series ni inventar reps del segundo tramo.",
       "source": "Formulario interactivo confirmado por el usuario en chat · martes 01/12/2026, sin movilidad ni calentamiento"
+    },
+    {
+      "id": "2026-12-02|hp261017-w7-d3-e1",
+      "date": "2026-12-02",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 3,
+      "exercise_id": "hp261017-w7-d3-e1",
+      "exercise": "Jalón al pecho con agarre neutro",
+      "sets": [
+        {
+          "kg": 75,
+          "reps": 15,
+          "load_scope": "máquina",
+          "set_number": 1
+        },
+        {
+          "kg": 80,
+          "reps": 10,
+          "load_scope": "máquina",
+          "set_number": 2
+        },
+        {
+          "kg": 85,
+          "reps": 9,
+          "load_scope": "máquina",
+          "set_number": 3
+        },
+        {
+          "kg": 90,
+          "reps": 8,
+          "load_scope": "máquina",
+          "set_number": 4
+        }
+      ],
+      "reported_load_kg": 75,
+      "reported_sets": 4,
+      "record_status": "confirmado",
+      "load_scope": "máquina",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-02|hp261017-w7-d3-e2",
+      "date": "2026-12-02",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 3,
+      "exercise_id": "hp261017-w7-d3-e2",
+      "exercise": "Remo a un brazo con mancuerna",
+      "sets": [
+        {
+          "kg": 36,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 38,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 38,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 36,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-02|hp261017-w7-d3-e3",
+      "date": "2026-12-02",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 3,
+      "exercise_id": "hp261017-w7-d3-e3",
+      "exercise": "Remo bajo Technogym Low Pull",
+      "sets": [
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "máquina",
+          "set_number": 1
+        },
+        {
+          "kg": 100,
+          "reps": 12,
+          "load_scope": "máquina",
+          "set_number": 2
+        },
+        {
+          "kg": 110,
+          "reps": 10,
+          "load_scope": "máquina",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 90,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina",
+      "rir": null,
+      "notes": "Máquina real: Technogym Low Pull, no confundir con Technogym Upper Back usado en otra sesión. Cargas de ambas máquinas no equivalentes.",
+      "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-02|hp261017-w7-d3-e4",
+      "date": "2026-12-02",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 3,
+      "exercise_id": "hp261017-w7-d3-e4",
+      "exercise": "Face pull con soga en polea",
+      "sets": [
+        {
+          "kg": 80,
+          "reps": 15,
+          "load_scope": "polea",
+          "set_number": 1
+        },
+        {
+          "kg": 90,
+          "reps": 15,
+          "load_scope": "polea",
+          "set_number": 2
+        },
+        {
+          "kg": 95,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 80,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-02|hp261017-w7-d3-e5",
+      "date": "2026-12-02",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 3,
+      "exercise_id": "hp261017-w7-d3-e5",
+      "exercise": "Curl con mancuernas",
+      "sets": [
+        {
+          "kg": 18,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 18,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 18,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 18,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "El formulario indicó series convencionales, pero el usuario aclaró: «Bíceps hice superserie 18kg + 12kg». Se preservan las 3 series confirmadas del curl con mancuernas de 18 kg × 12 rep; segundo tramo/componente informado de 12 kg sin repeticiones precisas, sin desglose por serie ni modalidad exacta. No se añaden series ni repeticiones no confirmadas.",
+      "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-02|hp261017-w7-d3-v2e6",
+      "date": "2026-12-02",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 3,
+      "exercise_id": "hp261017-w7-d3-v2e6",
+      "exercise": "Curl martillo sentado en banco a 60° con mancuernas",
+      "sets": [
+        {
+          "kg": 14,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 14,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 14,
+          "reps": 11,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 14,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Variante real: sentado en banco a 60°. Superserie de bíceps informada en observación general: «18kg + 12kg». Sin asignar tramo de 12 kg al curl martillo registrado a 14 kg.",
+      "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
     }
   ],
   "workout_metrics": [
