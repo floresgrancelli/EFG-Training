@@ -5,7 +5,7 @@
   "created_on": "2026-10-17",
   "weeks": 12,
   "days": 5,
-  "source_note": "Versión acordada con Edu. Core de rutina anterior adaptado a dos vueltas. Doce semanas sin cargas futuras inventadas; la estructura se revisa según respuesta y tiempo real. Cambio 22/10/2026: día miércoles modificado con core de 3 vueltas, giros con disco, pullover acostado, elevaciones de piernas, remo a un brazo, remo bajo pendiente de foto y face pull con soga en lugar de pec deck inverso; conservar fechas reales en historial. Ajuste 23/10/2026: jueves con core 3 vueltas, hip thrust barra libre primero, rumano con mancuernas segundo, prensa y gemelos en superserie B, femoral sentado habitual (no realizado el 23/10); hombros del 23/10 solo excepción histórica. | Revisión 25/10/2026 para semanas 2–12: sesiones de 70–80 min, presses de pecho exclusivamente con mancuernas, posteriores con mancuernas, abducción de cadera en jueves en lugar de curl femoral, 3 series en accesorios nuevos de tríceps y curl martillo, principales 4x6–8. Semana 1 histórica intacta. | Corrección 26/10/2026: press hombros mancuerna; laterales sentado mancuerna; tríceps unilateral patada de burro en cable. | Ajuste 27/10/2026: core martes 3 vueltas, gemelos de pie en lugar de sentado, carga sentadilla con barra y precaución por dolor lateral de cadera durante sentadilla/escala. | 30/10/2026: viernes futuro desde semana 3, pecho en máquina convergente más pec deck, espalda jalón y remo bajo, sin ejercicios aislados de hombro, bíceps Scott + martillo y tríceps francés + flexiones en superseries; semana 2 conservada para historial. | Ajuste 01/12/2026, vigente desde miércoles 02/12/2026 (semana 7, día 3): quitar del plan los 3 ejercicios del bloque inicial de core/calentamiento/movilidad de cada sesión futura. Se mantiene íntegro el trabajo principal de fuerza/hipertrofia, los planes de sesiones pasadas y todos los registros de historial. No se asignan cargas futuras ni se computan series de calentamiento.",
+  "source_note": "Versión acordada con Edu. Core de rutina anterior adaptado a dos vueltas. Doce semanas sin cargas futuras inventadas; la estructura se revisa según respuesta y tiempo real. Cambio 22/10/2026: día miércoles modificado con core de 3 vueltas, giros con disco, pullover acostado, elevaciones de piernas, remo a un brazo, remo bajo pendiente de foto y face pull con soga en lugar de pec deck inverso; conservar fechas reales en historial. Ajuste 23/10/2026: jueves con core 3 vueltas, hip thrust barra libre primero, rumano con mancuernas segundo, prensa y gemelos en superserie B, femoral sentado habitual (no realizado el 23/10); hombros del 23/10 solo excepción histórica. | Revisión 25/10/2026 para semanas 2–12: sesiones de 70–80 min, presses de pecho exclusivamente con mancuernas, posteriores con mancuernas, abducción de cadera en jueves en lugar de curl femoral, 3 series en accesorios nuevos de tríceps y curl martillo, principales 4x6–8. Semana 1 histórica intacta. | Corrección 26/10/2026: press hombros mancuerna; laterales sentado mancuerna; tríceps unilateral patada de burro en cable. | Ajuste 27/10/2026: core martes 3 vueltas, gemelos de pie en lugar de sentado, carga sentadilla con barra y precaución por dolor lateral de cadera durante sentadilla/escala. | 30/10/2026: viernes futuro desde semana 3, pecho en máquina convergente más pec deck, espalda jalón y remo bajo, sin ejercicios aislados de hombro, bíceps Scott + martillo y tríceps francés + flexiones en superseries; semana 2 conservada para historial. | Ajuste 01/12/2026, vigente desde miércoles 02/12/2026 (semana 7, día 3): quitar del plan los 3 ejercicios del bloque inicial de core/calentamiento/movilidad de cada sesión futura. Se mantiene íntegro el trabajo principal de fuerza/hipertrofia, los planes de sesiones pasadas y todos los registros de historial. No se asignan cargas futuras ni se computan series de calentamiento. | Corrección 04/12/2026: en viernes desde semana 7, press de pecho en máquina vertical (no convergente); conservar IDs y demás ejercicios. La referencia histórica vertical es 06/11/2026. No modificar sesiones pasadas.",
   "entries": [
     {
       "id": "hp261017-w1-d1-c1",
@@ -7834,7 +7834,7 @@
       "week": 7,
       "day": 5,
       "day_label": "Viernes",
-      "exercise": "Press horizontal en máquina convergente",
+      "exercise": "Press de pecho en máquina vertical",
       "series": "3",
       "repetitions": "8–12",
       "intensity": "RIR 2",
@@ -7843,9 +7843,9 @@
       "set_type": "individual",
       "set_group": "",
       "rest": "2–3 min",
-      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados.",
+      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados. Máquina vertical confirmada por Edu (04/12/2026); no equiparar con máquina convergente ni con press de pecho con mancuernas. Referencia histórica de máquina vertical 06/11/2026: 80 kg × 12, 85 kg × 12, 90 kg × 12.",
       "duration_unit": "reps",
-      "load_scope": "máquina"
+      "load_scope": "máquina vertical"
     },
     {
       "id": "hp261017-w7-d5-v3e5",
@@ -7986,7 +7986,7 @@
       "week": 8,
       "day": 5,
       "day_label": "Viernes",
-      "exercise": "Press horizontal en máquina convergente",
+      "exercise": "Press de pecho en máquina vertical",
       "series": "3",
       "repetitions": "8–12",
       "intensity": "RIR 2",
@@ -7995,9 +7995,9 @@
       "set_type": "individual",
       "set_group": "",
       "rest": "2–3 min",
-      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados.",
+      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados. Máquina vertical confirmada por Edu (04/12/2026); no equiparar con máquina convergente ni con press de pecho con mancuernas. Referencia histórica de máquina vertical 06/11/2026: 80 kg × 12, 85 kg × 12, 90 kg × 12.",
       "duration_unit": "reps",
-      "load_scope": "máquina"
+      "load_scope": "máquina vertical"
     },
     {
       "id": "hp261017-w8-d5-v3e5",
@@ -8138,7 +8138,7 @@
       "week": 9,
       "day": 5,
       "day_label": "Viernes",
-      "exercise": "Press horizontal en máquina convergente",
+      "exercise": "Press de pecho en máquina vertical",
       "series": "3",
       "repetitions": "8–12",
       "intensity": "RIR 2",
@@ -8147,9 +8147,9 @@
       "set_type": "individual",
       "set_group": "",
       "rest": "2–3 min",
-      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados.",
+      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados. Máquina vertical confirmada por Edu (04/12/2026); no equiparar con máquina convergente ni con press de pecho con mancuernas. Referencia histórica de máquina vertical 06/11/2026: 80 kg × 12, 85 kg × 12, 90 kg × 12.",
       "duration_unit": "reps",
-      "load_scope": "máquina"
+      "load_scope": "máquina vertical"
     },
     {
       "id": "hp261017-w9-d5-v3e5",
@@ -8290,7 +8290,7 @@
       "week": 10,
       "day": 5,
       "day_label": "Viernes",
-      "exercise": "Press horizontal en máquina convergente",
+      "exercise": "Press de pecho en máquina vertical",
       "series": "3",
       "repetitions": "8–12",
       "intensity": "RIR 2",
@@ -8299,9 +8299,9 @@
       "set_type": "individual",
       "set_group": "",
       "rest": "2–3 min",
-      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados.",
+      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados. Máquina vertical confirmada por Edu (04/12/2026); no equiparar con máquina convergente ni con press de pecho con mancuernas. Referencia histórica de máquina vertical 06/11/2026: 80 kg × 12, 85 kg × 12, 90 kg × 12.",
       "duration_unit": "reps",
-      "load_scope": "máquina"
+      "load_scope": "máquina vertical"
     },
     {
       "id": "hp261017-w10-d5-v3e5",
@@ -8442,7 +8442,7 @@
       "week": 11,
       "day": 5,
       "day_label": "Viernes",
-      "exercise": "Press horizontal en máquina convergente",
+      "exercise": "Press de pecho en máquina vertical",
       "series": "3",
       "repetitions": "8–12",
       "intensity": "RIR 2",
@@ -8451,9 +8451,9 @@
       "set_type": "individual",
       "set_group": "",
       "rest": "2–3 min",
-      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados.",
+      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados. Máquina vertical confirmada por Edu (04/12/2026); no equiparar con máquina convergente ni con press de pecho con mancuernas. Referencia histórica de máquina vertical 06/11/2026: 80 kg × 12, 85 kg × 12, 90 kg × 12.",
       "duration_unit": "reps",
-      "load_scope": "máquina"
+      "load_scope": "máquina vertical"
     },
     {
       "id": "hp261017-w11-d5-v3e5",
@@ -8594,7 +8594,7 @@
       "week": 12,
       "day": 5,
       "day_label": "Viernes",
-      "exercise": "Press horizontal en máquina convergente",
+      "exercise": "Press de pecho en máquina vertical",
       "series": "3",
       "repetitions": "8–12",
       "intensity": "RIR 2",
@@ -8603,9 +8603,9 @@
       "set_type": "individual",
       "set_group": "",
       "rest": "2–3 min",
-      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados.",
+      "notes": "Series de trabajo con técnica controlada. Evitar dolor; hoy no incluye deltoides aislados. Máquina vertical confirmada por Edu (04/12/2026); no equiparar con máquina convergente ni con press de pecho con mancuernas. Referencia histórica de máquina vertical 06/11/2026: 80 kg × 12, 85 kg × 12, 90 kg × 12.",
       "duration_unit": "reps",
-      "load_scope": "máquina"
+      "load_scope": "máquina vertical"
     },
     {
       "id": "hp261017-w12-d5-v3e5",
