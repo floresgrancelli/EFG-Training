@@ -5736,6 +5736,264 @@
       "rir": null,
       "notes": "Variante real: sentado en banco a 60°. Superserie de bíceps informada en observación general: «18kg + 12kg». Sin asignar tramo de 12 kg al curl martillo registrado a 14 kg.",
       "source": "Formulario interactivo confirmado por usuario · miércoles 02/12/2026; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-04|hp261017-w7-d5-v3e4",
+      "date": "2026-12-04",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 5,
+      "exercise_id": "hp261017-w7-d5-v3e4",
+      "exercise": "Chest Press · máquina vertical",
+      "sets": [
+        {
+          "kg": 80,
+          "reps": 13,
+          "load_scope": "máquina vertical",
+          "set_number": 1
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "máquina vertical",
+          "set_number": 2
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "máquina vertical",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 80,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina vertical",
+      "rir": null,
+      "notes": "Chest Press de máquina vertical confirmada por fotografía del usuario; mismo equipo/variante que el registro del 06/11/2026. No equiparar con press convergente.",
+      "source": "Formulario interactivo confirmado por usuario · viernes 04/12/2026; solo 18 de 24 series marcadas; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-04|hp261017-w7-d5-v3e5",
+      "date": "2026-12-04",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 5,
+      "exercise_id": "hp261017-w7-d5-v3e5",
+      "exercise": "Pec deck con apoyo de antebrazos",
+      "sets": [
+        {
+          "kg": 80,
+          "reps": 12,
+          "load_scope": "máquina",
+          "set_number": 1
+        },
+        {
+          "kg": 85,
+          "reps": 12,
+          "load_scope": "máquina",
+          "set_number": 2
+        },
+        {
+          "kg": 90,
+          "reps": 10,
+          "load_scope": "máquina",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 80,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por usuario · viernes 04/12/2026; solo 18 de 24 series marcadas; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-04|hp261017-w7-d5-v3e6",
+      "date": "2026-12-04",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 5,
+      "exercise_id": "hp261017-w7-d5-v3e6",
+      "exercise": "Jalón de espalda en máquina del viernes",
+      "sets": [
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "máquina distinta de la polea del miércoles",
+          "set_number": 1
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "máquina distinta de la polea del miércoles",
+          "set_number": 2
+        },
+        {
+          "kg": 100,
+          "reps": 10,
+          "load_scope": "máquina distinta de la polea del miércoles",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 90,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina distinta de la polea del miércoles",
+      "rir": null,
+      "notes": "Variante real: máquina de jalón usada el viernes, distinta a la polea del miércoles. Mantener cargas separadas.",
+      "source": "Formulario interactivo confirmado por usuario · viernes 04/12/2026; solo 18 de 24 series marcadas; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-04|hp261017-w7-d5-v3e7",
+      "date": "2026-12-04",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 5,
+      "exercise_id": "hp261017-w7-d5-v3e7",
+      "exercise": "Remo en Technogym Upper Back",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "máquina Technogym Upper Back",
+          "set_number": 1
+        },
+        {
+          "kg": 60,
+          "reps": 12,
+          "load_scope": "máquina Technogym Upper Back",
+          "set_number": 2
+        },
+        {
+          "kg": 65,
+          "reps": 10,
+          "load_scope": "máquina Technogym Upper Back",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 55,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina Technogym Upper Back",
+      "rir": null,
+      "notes": "Sustituyó Remo bajo Technogym Low Pull previsto en el plan. Technogym Upper Back es una máquina diferente; no mezclar ni equiparar sus cargas con las del Low Pull.",
+      "source": "Formulario interactivo confirmado por usuario · viernes 04/12/2026; solo 18 de 24 series marcadas; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-04|hp261017-w7-d5-v3e8",
+      "date": "2026-12-04",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 5,
+      "exercise_id": "hp261017-w7-d5-v3e8",
+      "exercise": "Curl de bíceps con mancuernas · rest-pause",
+      "sets": [
+        {
+          "kg": 18,
+          "reps": 25,
+          "load_scope": "por mancuerna",
+          "set_number": 1,
+          "technique": "rest-pause",
+          "reps_are_total_per_composite_set": true,
+          "rest_pause_blocks": null,
+          "rest_between_blocks_seconds": null,
+          "rest_between_sets_seconds": null
+        },
+        {
+          "kg": 18,
+          "reps": 25,
+          "load_scope": "por mancuerna",
+          "set_number": 2,
+          "technique": "rest-pause",
+          "reps_are_total_per_composite_set": true,
+          "rest_pause_blocks": null,
+          "rest_between_blocks_seconds": null,
+          "rest_between_sets_seconds": null
+        },
+        {
+          "kg": 18,
+          "reps": 25,
+          "load_scope": "por mancuerna",
+          "set_number": 3,
+          "technique": "rest-pause",
+          "reps_are_total_per_composite_set": true,
+          "rest_pause_blocks": null,
+          "rest_between_blocks_seconds": null,
+          "rest_between_sets_seconds": null
+        }
+      ],
+      "reported_load_kg": 18,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Reemplazó Curl Scott del plan. Confirmadas tres series compuestas rest-pause de 18 kg por mancuerna × 25 repeticiones TOTALES por serie. Se desconoce el desglose de bloques y las pausas de hoy; el patrón de 3+4+5+6+7 y pausas 15 s/3 min fue solamente referencia histórica, NO confirmado para esta sesión. No atribuirlo automáticamente. Curl martillo no marcado y no registrado.",
+      "source": "Formulario interactivo confirmado por usuario · viernes 04/12/2026; solo 18 de 24 series marcadas; sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-04|hp261017-w7-d5-v3e10",
+      "date": "2026-12-04",
+      "block_id": "hipertrofia-2026-10",
+      "week": 7,
+      "day": 5,
+      "exercise_id": "hp261017-w7-d5-v3e10",
+      "exercise": "Extensión de tríceps en polea con barra · drop set triple",
+      "sets": [
+        {
+          "kg": 71,
+          "reps": 12,
+          "load_scope": "polea con barra",
+          "set_number": 1,
+          "technique": "drop set triple",
+          "drop_set_kg": 50,
+          "drop_set_reps": 12,
+          "drop_set_load_scope": "polea con barra",
+          "drop_set_2_kg": 30,
+          "drop_set_2_reps": null,
+          "drop_set_2_until_failure": true,
+          "drop_set_2_load_scope": "polea con barra",
+          "confirmed_min_reps": 24
+        },
+        {
+          "kg": 70,
+          "reps": 12,
+          "load_scope": "polea con barra",
+          "set_number": 2,
+          "technique": "drop set triple",
+          "drop_set_kg": 50,
+          "drop_set_reps": 12,
+          "drop_set_load_scope": "polea con barra",
+          "drop_set_2_kg": 30,
+          "drop_set_2_reps": null,
+          "drop_set_2_until_failure": true,
+          "drop_set_2_load_scope": "polea con barra",
+          "confirmed_min_reps": 24
+        },
+        {
+          "kg": 70,
+          "reps": 12,
+          "load_scope": "polea con barra",
+          "set_number": 3,
+          "technique": "drop set triple",
+          "drop_set_kg": 50,
+          "drop_set_reps": 12,
+          "drop_set_load_scope": "polea con barra",
+          "drop_set_2_kg": 30,
+          "drop_set_2_reps": null,
+          "drop_set_2_until_failure": true,
+          "drop_set_2_load_scope": "polea con barra",
+          "confirmed_min_reps": 24
+        }
+      ],
+      "reported_load_kg": 71,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea con barra",
+      "rir": null,
+      "notes": "Reemplazó Press francés con mancuernas. Cada serie compuesta: primer tramo 71 kg × 12 (S1), 70 kg × 12 (S2 y S3); segundo tramo 50 kg × 12; tercer tramo 30 kg hasta el fallo, repeticiones no cuantificadas. Son 3 series compuestas, no 9. Flexiones de brazos no marcadas y no registradas.",
+      "source": "Formulario interactivo confirmado por usuario · viernes 04/12/2026; solo 18 de 24 series marcadas; sin calentamiento ni movilidad"
     }
   ],
   "workout_metrics": [
