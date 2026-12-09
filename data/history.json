@@ -6182,6 +6182,30 @@
       "rir": null,
       "notes": "Modalidad declarada por usuario: superserie / descendente. Solo S1 y S2 marcadas; cada serie compuesta fue 18 kg × 10 rep + 12 kg × 10 rep (por mancuerna). La serie S3 de curl no fue marcada; no agregar. El curl martillo no fue registrado hoy.",
       "source": "Formulario interactivo confirmado por usuario · miércoles 09/12/2026 · semana 8 día 3 · 15/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-09|hp261017-w8-d3-v2e6",
+      "date": "2026-12-09",
+      "block_id": "hipertrofia-2026-10",
+      "week": 8,
+      "day": 3,
+      "exercise_id": "hp261017-w8-d3-v2e6",
+      "exercise": "Curl martillo con soga en polea",
+      "planned_exercise": "Curl martillo con mancuernas",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 10,
+          "load_scope": "polea con soga"
+        }
+      ],
+      "reported_load_kg": 55,
+      "reported_sets": 1,
+      "record_status": "confirmado",
+      "load_scope": "polea con soga",
+      "rir": null,
+      "notes": "Sustituye curl martillo con mancuernas programado por curl martillo con soga en polea. Usuario informó 55 kg × 10 repeticiones sin número explícito de serie. Se documenta una sola serie y no se inventan S2 ni S3. Carga de polea no comparable a mancuernas.",
+      "source": "Aclaración posterior del usuario para entrenamiento del miércoles 09/12/2026"
     }
   ],
   "workout_metrics": [
