@@ -6206,6 +6206,234 @@
       "rir": null,
       "notes": "Sustituye curl martillo con mancuernas programado por curl martillo con soga en polea. Usuario informó 55 kg × 10 repeticiones sin número explícito de serie. Se documenta una sola serie y no se inventan S2 ni S3. Carga de polea no comparable a mancuernas.",
       "source": "Aclaración posterior del usuario para entrenamiento del miércoles 09/12/2026"
+    },
+    {
+      "id": "2026-12-16|hp261017-w9-d3-e1",
+      "date": "2026-12-16",
+      "block_id": "hipertrofia-2026-10",
+      "week": 9,
+      "day": 3,
+      "exercise_id": "hp261017-w9-d3-e1",
+      "exercise": "Jalón al pecho con agarre neutro",
+      "sets": [
+        {
+          "kg": 80,
+          "reps": 12,
+          "load_scope": "máquina / polea del miércoles",
+          "set_number": 1
+        },
+        {
+          "kg": 85,
+          "reps": 10,
+          "load_scope": "máquina / polea del miércoles",
+          "set_number": 2
+        },
+        {
+          "kg": 85,
+          "reps": 10,
+          "load_scope": "máquina / polea del miércoles",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 80,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina / polea del miércoles",
+      "rir": null,
+      "notes": "Máquina/polea del miércoles; es distinta de la máquina de jalón del viernes. S4 no fue marcada ni informada, no registrar.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 16/12/2026 · semana 9 día 3 · 18/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-16|hp261017-w9-d3-e2",
+      "date": "2026-12-16",
+      "block_id": "hipertrofia-2026-10",
+      "week": 9,
+      "day": 3,
+      "exercise_id": "hp261017-w9-d3-e2",
+      "exercise": "Remo a un brazo con mancuerna",
+      "sets": [
+        {
+          "kg": 38,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 38,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 38,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 38,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 16/12/2026 · semana 9 día 3 · 18/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-16|hp261017-w9-d3-e3",
+      "date": "2026-12-16",
+      "block_id": "hipertrofia-2026-10",
+      "week": 9,
+      "day": 3,
+      "exercise_id": "hp261017-w9-d3-e3",
+      "exercise": "Remo bajo Technogym Low Pull",
+      "sets": [
+        {
+          "kg": 110,
+          "reps": 12,
+          "load_scope": "máquina Technogym Low Pull",
+          "set_number": 1
+        },
+        {
+          "kg": 110,
+          "reps": 10,
+          "load_scope": "máquina Technogym Low Pull",
+          "set_number": 2
+        },
+        {
+          "kg": 110,
+          "reps": 10,
+          "load_scope": "máquina Technogym Low Pull",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 110,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina Technogym Low Pull",
+      "rir": null,
+      "notes": "Máquina real Technogym Low Pull; no mezclar ni equiparar con Technogym Upper Back.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 16/12/2026 · semana 9 día 3 · 18/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-16|hp261017-w9-d3-e4",
+      "date": "2026-12-16",
+      "block_id": "hipertrofia-2026-10",
+      "week": 9,
+      "day": 3,
+      "exercise_id": "hp261017-w9-d3-e4",
+      "exercise": "Face pull con soga en polea",
+      "sets": [
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 1
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 2
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 90,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 16/12/2026 · semana 9 día 3 · 18/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-16|hp261017-w9-d3-e5",
+      "date": "2026-12-16",
+      "block_id": "hipertrofia-2026-10",
+      "week": 9,
+      "day": 3,
+      "exercise_id": "hp261017-w9-d3-e5",
+      "exercise": "Curl de bíceps con mancuernas · descendente",
+      "sets": [
+        {
+          "kg": 18,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 1,
+          "technique": "drop set / serie descendente",
+          "drop_set_kg": 14,
+          "drop_set_reps": 10,
+          "drop_set_load_scope": "por mancuerna"
+        },
+        {
+          "kg": 18,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 2,
+          "technique": "drop set / serie descendente",
+          "drop_set_kg": 14,
+          "drop_set_reps": 10,
+          "drop_set_load_scope": "por mancuerna"
+        },
+        {
+          "kg": 18,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 3,
+          "technique": "drop set / serie descendente",
+          "drop_set_kg": 14,
+          "drop_set_reps": 10,
+          "drop_set_load_scope": "por mancuerna"
+        }
+      ],
+      "reported_load_kg": 18,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Tres series compuestas descendentes confirmadas. Cada una: mancuernas de 18 kg × 10 rep + mancuernas de 14 kg × 10 rep. Cada secuencia cuenta como una sola serie, no seis. No es rest-pause.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 16/12/2026 · semana 9 día 3 · 18/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-16|hp261017-w9-d3-v2e6",
+      "date": "2026-12-16",
+      "block_id": "hipertrofia-2026-10",
+      "week": 9,
+      "day": 3,
+      "exercise_id": "hp261017-w9-d3-v2e6",
+      "exercise": "Curl martillo con soga en polea",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 10,
+          "load_scope": "polea con soga",
+          "set_number": 1
+        },
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "polea con soga",
+          "set_number": 2
+        },
+        {
+          "kg": 60,
+          "reps": 10,
+          "load_scope": "polea con soga",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 55,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea con soga",
+      "rir": null,
+      "notes": "Sustituye curl martillo con mancuernas programado. Carga real de polea con soga, no equiparar con cargas por mancuerna.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 16/12/2026 · semana 9 día 3 · 18/19 series marcadas, sin calentamiento ni movilidad"
     }
   ],
   "workout_metrics": [
