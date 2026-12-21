@@ -6540,8 +6540,116 @@
       "record_status": "confirmado",
       "load_scope": "máquina",
       "rir": null,
-      "notes": "OBSERVACIONES GENERALES DEL USUARIO PARA ESTA SESIÓN (NO CONTABILIZADAS COMO SERIES PORQUE EL FORMULARIO SOLO MARCÓ 9/16 DE PECHO): «Hice extensión de tríceps en cuerda a un brazo. 30kg x 12; Extensión e tríceps por arriba de la cabeza 60kg x 10; Parada de burro igual que la última vez». Se preservan literalmente las variantes y cargas/repeticiones comunicadas: extensión de tríceps unilateral con cuerda 30 kg × 12; extensión de tríceps por encima de la cabeza 60 kg × 10; patada de burro en cable según último registro, sin número de series ni detalles confirmados para el 21/12. Referencia última patada de burro registrada el 30/11: 15 kg × 12, 3 series, pero NO se asume repetida exactamente hoy. Ninguna serie de tríceps fue marcada en el formulario; no se agregan series de tríceps ni se cuentan en las 9/16.",
+      "notes": "Observaciones iniciales conservadas: «Hice extensión de tríceps en cuerda a un brazo. 30kg x 12; Extensión e tríceps por arriba de la cabeza 60kg x 10; Parada de burro igual que la última vez». Posteriormente el usuario confirmó: «3 series de cada ejercicio». Los tres ejercicios de tríceps ya tienen registros independientes de tres series cada uno; la extensión por encima de la cabeza fue adicional al plan. No duplicar estas series desde las observaciones.",
       "source": "Formulario interactivo confirmado por el usuario · lunes 21/12/2026 · semana 10 día 1 · 9/16 series marcadas (hombros no incluidos), sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-21|hp261017-w10-d1-e5",
+      "date": "2026-12-21",
+      "block_id": "hipertrofia-2026-10",
+      "week": 10,
+      "day": 1,
+      "exercise_id": "hp261017-w10-d1-e5",
+      "exercise": "Extensión unilateral de tríceps con cuerda en polea",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 12,
+          "load_scope": "polea con cuerda, unilateral",
+          "set_number": 1
+        },
+        {
+          "kg": 30,
+          "reps": 12,
+          "load_scope": "polea con cuerda, unilateral",
+          "set_number": 2
+        },
+        {
+          "kg": 30,
+          "reps": 12,
+          "load_scope": "polea con cuerda, unilateral",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 30,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea con cuerda, unilateral",
+      "rir": null,
+      "notes": "Sustituyó extensión de tríceps con cuerda bilateral prevista. Primero informó 30 kg × 12 rep y después aclaró que hizo tres series de cada uno de los tres ejercicios de tríceps. La carga y repeticiones comunicadas para el ejercicio se aplican a sus tres series; no hubo desglose distinto serie por serie.",
+      "source": "Aclaración posterior del usuario 21/12/2026: 3 series de cada uno de los tres ejercicios de tríceps; cargas y repeticiones aportadas en observaciones del entrenamiento"
+    },
+    {
+      "id": "2026-12-21|extra-2026-12-21-triceps-overhead",
+      "date": "2026-12-21",
+      "block_id": "hipertrofia-2026-10",
+      "week": 10,
+      "day": 1,
+      "exercise_id": "extra-2026-12-21-triceps-overhead",
+      "exercise": "Extensión de tríceps por encima de la cabeza",
+      "sets": [
+        {
+          "kg": 60,
+          "reps": 10,
+          "load_scope": "equipo no especificado",
+          "set_number": 1
+        },
+        {
+          "kg": 60,
+          "reps": 10,
+          "load_scope": "equipo no especificado",
+          "set_number": 2
+        },
+        {
+          "kg": 60,
+          "reps": 10,
+          "load_scope": "equipo no especificado",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 60,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "equipo no especificado",
+      "rir": null,
+      "notes": "Ejercicio adicional realizado fuera del plan activo. Usuario informó 60 kg × 10 rep y confirmó tres series del ejercicio. No se especificó el equipo o accesorio exacto, así que no se presume polea/barra/mancuerna. La carga y repeticiones comunicadas se aplican a las tres series, sin desglose distinto.",
+      "source": "Aclaración posterior del usuario 21/12/2026: 3 series de cada uno de los tres ejercicios de tríceps; cargas y repeticiones aportadas en observaciones del entrenamiento"
+    },
+    {
+      "id": "2026-12-21|hp261017-w10-d1-v2e7",
+      "date": "2026-12-21",
+      "block_id": "hipertrofia-2026-10",
+      "week": 10,
+      "day": 1,
+      "exercise_id": "hp261017-w10-d1-v2e7",
+      "exercise": "Patada de burro de tríceps en cable",
+      "sets": [
+        {
+          "kg": 15,
+          "reps": 12,
+          "load_scope": "polea unilateral",
+          "set_number": 1
+        },
+        {
+          "kg": 15,
+          "reps": 12,
+          "load_scope": "polea unilateral",
+          "set_number": 2
+        },
+        {
+          "kg": 15,
+          "reps": 12,
+          "load_scope": "polea unilateral",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 15,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea unilateral",
+      "rir": null,
+      "notes": "El usuario indicó 'Patada de burro igual que la última vez' y aclaró que realizó tres series de cada ejercicio de tríceps. Se replica la referencia confirmada del 30/11/2026: 15 kg × 12 rep, tres series de polea unilateral. No se inventaron otras variantes ni series.",
+      "source": "Aclaración posterior del usuario 21/12/2026: 3 series de cada uno de los tres ejercicios de tríceps; cargas y repeticiones aportadas en observaciones del entrenamiento"
     }
   ],
   "workout_metrics": [
