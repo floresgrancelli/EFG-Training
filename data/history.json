@@ -6878,6 +6878,186 @@
       "rir": null,
       "notes": "Curl martillo con soga en polea: sustitución del curl martillo con mancuernas del plan. No equiparar peso de polea a peso por mancuerna.",
       "source": "Entrenamiento interactivo confirmado por usuario · miércoles 23/12/2026, semana 10 día 3, 18/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-28|hp261017-w11-d1-v2e2",
+      "date": "2026-12-28",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 1,
+      "exercise_id": "hp261017-w11-d1-v2e2",
+      "exercise": "Press plano con mancuernas",
+      "sets": [
+        {
+          "kg": 32,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 32,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 32,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 32,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "",
+      "source": "Entrenamiento interactivo confirmado por usuario · lunes 28/12/2026 · semana 11 día 1 · 15/19 series marcadas, sin hombros, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-28|hp261017-w11-d1-e3",
+      "date": "2026-12-28",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 1,
+      "exercise_id": "hp261017-w11-d1-e3",
+      "exercise": "Pec deck con apoyo de antebrazos",
+      "sets": [
+        {
+          "kg": 95,
+          "reps": 12,
+          "load_scope": "máquina",
+          "set_number": 1
+        },
+        {
+          "kg": 95,
+          "reps": 12,
+          "load_scope": "máquina",
+          "set_number": 2
+        },
+        {
+          "kg": 95,
+          "reps": 10,
+          "load_scope": "máquina",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 95,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina",
+      "rir": null,
+      "notes": "",
+      "source": "Entrenamiento interactivo confirmado por usuario · lunes 28/12/2026 · semana 11 día 1 · 15/19 series marcadas, sin hombros, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-28|hp261017-w11-d1-e5",
+      "date": "2026-12-28",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 1,
+      "exercise_id": "hp261017-w11-d1-e5",
+      "exercise": "Extensión unilateral de tríceps con cuerda",
+      "sets": [
+        {
+          "kg": 30,
+          "reps": 12,
+          "load_scope": "polea con cuerda, unilateral",
+          "set_number": 1
+        },
+        {
+          "kg": 30,
+          "reps": 12,
+          "load_scope": "polea con cuerda, unilateral",
+          "set_number": 2
+        },
+        {
+          "kg": 30,
+          "reps": 12,
+          "load_scope": "polea con cuerda, unilateral",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 30,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea con cuerda, unilateral",
+      "rir": null,
+      "notes": "Sustituye la variante estándar de extensión de tríceps con cuerda del plan: modalidad real unilateral (a un brazo), no equiparar con carga bilateral.",
+      "source": "Entrenamiento interactivo confirmado por usuario · lunes 28/12/2026 · semana 11 día 1 · 15/19 series marcadas, sin hombros, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-28|extra-2026-12-28-triceps-overhead",
+      "date": "2026-12-28",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 1,
+      "exercise_id": "extra-2026-12-28-triceps-overhead",
+      "exercise": "Extensión de tríceps por encima de la cabeza",
+      "sets": [
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "equipo no especificado",
+          "set_number": 1
+        },
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "equipo no especificado",
+          "set_number": 2
+        },
+        {
+          "kg": 55,
+          "reps": 12,
+          "load_scope": "equipo no especificado",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 55,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "equipo no especificado",
+      "rir": null,
+      "notes": "Ejercicio extra fuera del plan. El usuario especificó extensión por encima de la cabeza pero no el equipo; no inferir polea, mancuerna, barra o máquina.",
+      "source": "Entrenamiento interactivo confirmado por usuario · lunes 28/12/2026 · semana 11 día 1 · 15/19 series marcadas, sin hombros, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-28|hp261017-w11-d1-v2e7",
+      "date": "2026-12-28",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 1,
+      "exercise_id": "hp261017-w11-d1-v2e7",
+      "exercise": "Patada de burro de tríceps en cable",
+      "sets": [
+        {
+          "kg": 12,
+          "reps": 15,
+          "load_scope": "polea unilateral",
+          "set_number": 1
+        },
+        {
+          "kg": 12,
+          "reps": 15,
+          "load_scope": "polea unilateral",
+          "set_number": 2
+        },
+        {
+          "kg": 12,
+          "reps": 15,
+          "load_scope": "polea unilateral",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 12,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea unilateral",
+      "rir": null,
+      "notes": "",
+      "source": "Entrenamiento interactivo confirmado por usuario · lunes 28/12/2026 · semana 11 día 1 · 15/19 series marcadas, sin hombros, sin calentamiento ni movilidad"
     }
   ],
   "workout_metrics": [
