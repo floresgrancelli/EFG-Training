@@ -7058,6 +7058,240 @@
       "rir": null,
       "notes": "",
       "source": "Entrenamiento interactivo confirmado por usuario · lunes 28/12/2026 · semana 11 día 1 · 15/19 series marcadas, sin hombros, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-30|hp261017-w11-d3-e1",
+      "date": "2026-12-30",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 3,
+      "exercise_id": "hp261017-w11-d3-e1",
+      "exercise": "Dominadas libres",
+      "sets": [
+        {
+          "kg": 0,
+          "reps": 12,
+          "load_scope": "peso corporal sin asistencia ni lastre",
+          "set_number": 1
+        },
+        {
+          "kg": 0,
+          "reps": 12,
+          "load_scope": "peso corporal sin asistencia ni lastre",
+          "set_number": 2
+        },
+        {
+          "kg": 0,
+          "reps": 12,
+          "load_scope": "peso corporal sin asistencia ni lastre",
+          "set_number": 3
+        },
+        {
+          "kg": 0,
+          "reps": 12,
+          "load_scope": "peso corporal sin asistencia ni lastre",
+          "set_number": 4
+        }
+      ],
+      "reported_load_kg": 0,
+      "reported_sets": 4,
+      "record_status": "confirmado",
+      "load_scope": "peso corporal sin asistencia ni lastre",
+      "rir": null,
+      "notes": "Sustituye el jalón al pecho con agarre neutro previsto en el plan. Dominadas libres sin asistencia ni lastre, 0 kg de carga externa; usar el ID original del ejercicio previsto, sin equiparar los 0 kg externos a las cargas de la polea.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 30/12/2026 · semana 11 día 3 · 19/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-30|hp261017-w11-d3-e2",
+      "date": "2026-12-30",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 3,
+      "exercise_id": "hp261017-w11-d3-e2",
+      "exercise": "Remo a un brazo con mancuerna",
+      "sets": [
+        {
+          "kg": 40,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 40,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 40,
+          "reps": 10,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 40,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 30/12/2026 · semana 11 día 3 · 19/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-30|hp261017-w11-d3-e3",
+      "date": "2026-12-30",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 3,
+      "exercise_id": "hp261017-w11-d3-e3",
+      "exercise": "Remo bajo Technogym Low Pull",
+      "sets": [
+        {
+          "kg": 100,
+          "reps": 12,
+          "load_scope": "máquina Technogym Low Pull",
+          "set_number": 1
+        },
+        {
+          "kg": 100,
+          "reps": 12,
+          "load_scope": "máquina Technogym Low Pull",
+          "set_number": 2
+        },
+        {
+          "kg": 100,
+          "reps": 12,
+          "load_scope": "máquina Technogym Low Pull",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 100,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "máquina Technogym Low Pull",
+      "rir": null,
+      "notes": "Máquina real Technogym Low Pull. No confundir ni mezclar cargas con Technogym Upper Back.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 30/12/2026 · semana 11 día 3 · 19/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-30|hp261017-w11-d3-e4",
+      "date": "2026-12-30",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 3,
+      "exercise_id": "hp261017-w11-d3-e4",
+      "exercise": "Face pull con soga en polea",
+      "sets": [
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 1
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 2
+        },
+        {
+          "kg": 90,
+          "reps": 12,
+          "load_scope": "polea",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 90,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "polea",
+      "rir": null,
+      "notes": "Observación adicional previa a face pull: «Antes de facepull metí pullover en polea parado 3 series de 12 con 65kg». Registro de observación de 3×12×65 kg realizado en polea de pie, pero no incluido en las 19 series marcadas de la ficha ni agregado como ejercicio extra estructurado sin casillas propias.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 30/12/2026 · semana 11 día 3 · 19/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-30|hp261017-w11-d3-e5",
+      "date": "2026-12-30",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 3,
+      "exercise_id": "hp261017-w11-d3-e5",
+      "exercise": "Curl con mancuernas · descendente",
+      "sets": [
+        {
+          "kg": 20,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1,
+          "technique": "drop set / serie descendente",
+          "drop_set_kg": 14,
+          "drop_set_reps": 10,
+          "drop_set_load_scope": "por mancuerna"
+        },
+        {
+          "kg": 20,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 2,
+          "technique": "drop set / serie descendente",
+          "drop_set_kg": 14,
+          "drop_set_reps": 10,
+          "drop_set_load_scope": "por mancuerna"
+        },
+        {
+          "kg": 20,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 3,
+          "technique": "drop set / serie descendente",
+          "drop_set_kg": 14,
+          "drop_set_reps": 10,
+          "drop_set_load_scope": "por mancuerna"
+        }
+      ],
+      "reported_load_kg": 20,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Tres series compuestas descendentes. Cada una: 20 kg × 12 rep + 14 kg × 10 rep, por mancuerna. Contar una sola serie por cada secuencia, sin inventar pausas.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 30/12/2026 · semana 11 día 3 · 19/19 series marcadas, sin calentamiento ni movilidad"
+    },
+    {
+      "id": "2026-12-30|hp261017-w11-d3-v2e6",
+      "date": "2026-12-30",
+      "block_id": "hipertrofia-2026-10",
+      "week": 11,
+      "day": 3,
+      "exercise_id": "hp261017-w11-d3-v2e6",
+      "exercise": "Curl martillo sentado con mancuernas a 60°",
+      "sets": [
+        {
+          "kg": 14,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 1
+        },
+        {
+          "kg": 14,
+          "reps": 12,
+          "load_scope": "por mancuerna",
+          "set_number": 2
+        },
+        {
+          "kg": 14,
+          "reps": 11,
+          "load_scope": "por mancuerna",
+          "set_number": 3
+        }
+      ],
+      "reported_load_kg": 14,
+      "reported_sets": 3,
+      "record_status": "confirmado",
+      "load_scope": "por mancuerna",
+      "rir": null,
+      "notes": "Variante real curl martillo sentado con mancuernas, respaldo a 60°. No confundir con el curl martillo con soga en polea de sesiones anteriores.",
+      "source": "Formulario interactivo confirmado por el usuario · miércoles 30/12/2026 · semana 11 día 3 · 19/19 series marcadas, sin calentamiento ni movilidad"
     }
   ],
   "workout_metrics": [
